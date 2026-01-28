@@ -1,0 +1,71 @@
+.heading {
+    font-size: 2.5rem;
+    margin: 3rem 0;
+    text-align: center;
+    color: #fff;
+}
+
+.tableWrapper {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #e0e0e0;
+}
+
+.table th {
+    text-align: left;
+    padding: 1.5rem;
+    background: rgba(0, 0, 0, 0.2);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    color: #a0aec0;
+}
+
+.table td {
+    padding: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.row:hover {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.rank {
+    font-weight: 700;
+    color: #718096;
+}
+
+.top1 {
+    color: #ffd700;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+.top2 {
+    color: #c0c0c0;
+}
+
+.top3 {
+    color: #cd7f32;
+}
+
+.name {
+    font-weight: 600;
+    color: #fff;
+}
+
+.school {
+    color: #a0aec0;
+}
+
+.score {
+    font-weight: 700;
+    color: #00f260;
+}
